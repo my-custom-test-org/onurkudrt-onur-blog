@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "Web Sitesi",
+    "keywords": [],
+    "description": ""
+  },
+  "pages": [
+    "home"
+  ],
+  "contact": {
+    "email": "",
+    "hours": "",
+    "phone": "",
+    "mapUrl": "",
+    "address": "",
+    "whatsapp": "",
+    "instagram": ""
+  },
+  "business": {
+    "name": "Yeni Web Sitesi",
+    "tone": "Profesyonel ve samimi",
+    "logoUrl": null,
+    "tagline": "",
+    "industry": "General",
+    "language": "tr"
+  },
+  "features": [
+    "contact-form",
+    "seo"
+  ],
+  "preferences": {
+    "style": "luxury-editorial",
+    "animations": true
+  },
+  "protectedSections": []
+}
