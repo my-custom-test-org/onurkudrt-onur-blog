@@ -1,27 +1,27 @@
 {
   "seo": {
-    "title": "Web Sitesi",
+    "title": "Onur Blog - Kişisel Blog ve Yaratıcı İçerikler",
     "keywords": [],
-    "description": ""
+    "description": "Kişisel blogum, düşüncelerim ve yaratıcı içeriklerim burada. Minimalist tasarım ile hızlı okuma deneyimi."
   },
   "pages": [
     "home"
   ],
   "contact": {
-    "email": "",
-    "hours": "",
-    "phone": "",
+    "email": null,
+    "hours": null,
+    "phone": null,
     "mapUrl": "",
-    "address": "",
-    "whatsapp": "",
+    "address": null,
+    "whatsapp": null,
     "instagram": ""
   },
   "business": {
-    "name": "Yeni Web Sitesi",
-    "tone": "Profesyonel ve samimi",
+    "name": "Onur Blog",
+    "tone": "clean, professional",
     "logoUrl": null,
-    "tagline": "",
-    "industry": "General",
+    "tagline": "Kişisel Blog & Yaratıcı İçerikler",
+    "industry": "Blog & Creative",
     "language": "tr"
   },
   "features": [
